@@ -4,7 +4,7 @@
 
 ---
 
-[Slides here](n8n-pipelines.pdf)
+[Slides here](https://raw.githubusercontent.com/jsoma/workshop-n8n/main/n8n-pipelines.pdf)
 
 ## What is n8n?
 
